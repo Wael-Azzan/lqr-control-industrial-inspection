@@ -1,5 +1,3 @@
-# lqr-control-industrial-inspection
-
 # LQR-Based Control System for Industrial Inspection
 
 > **Status:** Work in Progress (Independent Control Engineering Project)
